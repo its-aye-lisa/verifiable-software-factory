@@ -52,7 +52,7 @@ jobs:
 
       - name: Open Autonomous POA&M Issue if Drift or Control Regression Detected
         if: steps.vuln.outcome == 'failure' || steps.redteam.outcome == 'failure'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const title = `[POA&M][Autonomous Defense] ConMon Control or CVE Drift Detected (${new Date().toISOString().slice(0,10)})`;
