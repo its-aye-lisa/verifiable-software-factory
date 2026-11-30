@@ -33,7 +33,7 @@ jobs:
         with:
           repository: ${{ github.repository_owner }}/new-vision-gaming
           path: _target-app
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version: '1.27.4'
           cache: true
