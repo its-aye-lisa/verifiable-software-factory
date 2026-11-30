@@ -80,7 +80,7 @@ jobs:
           category: semgrep-sast
 
       - name: SAST — Gosec (Go Security Checker SARIF)
-        uses: securego/gosec@v2.22.2
+        uses: securego/gosec@v2.30.0
         with:
           args: '-no-fail -fmt sarif -out gosec-results.sarif ./factory/...'
 
