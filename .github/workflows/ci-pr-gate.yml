@@ -181,7 +181,7 @@ jobs:
           path: _target-app
 
       - name: Hadolint Dockerfile STIG Lint
-        uses: hadolint/hadolint-action@v3.1.0
+        uses: hadolint/hadolint-action@v3.5.0
         with:
           dockerfile: _target-app/Dockerfile
           failure-threshold: error
